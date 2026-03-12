@@ -1,0 +1,50 @@
+/* Common Styles */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Azeret Mono", monospace;
+}
+.btn{
+    padding: 17px 24px;
+    background: white;
+    border: 1px solid black;
+    border-radius: 5px;
+    font-weight: 500;
+}
+.btn:hover{
+    background-color: black;
+    color: white;
+}
+.container{
+    margin: 0 150px;
+}
+
+/* Style */
+/* Header Background */
+header{
+    background-image: url("../assets/Hero-bg.png");
+}
+/* Navbar Section */
+#navbar{
+    display: flex;
+    justify-content: space-between;
+}
+#navbar h1{
+    font-size: 28px;
+    font-weight:bold ;
+}
+/* Navbar Head Section */
+#navbarhead{
+    text-align: center;
+    line-height: 50px;
+}
+
+#contactbtn{
+    background-color: black;
+    color: white;
+}
+#contactbtn:hover{
+    background-color: white;
+    color: black;
+}
