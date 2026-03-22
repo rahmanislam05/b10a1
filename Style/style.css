@@ -1,50 +1,231 @@
 /* Common Styles */
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
     font-family: "Azeret Mono", monospace;
 }
-.btn{
+
+.container {
+    margin: 0 100px;
+}
+
+.center * {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+p {
+    color: #0D132180;
+}
+
+.btn {
     padding: 17px 24px;
+    color: #0D1321;
     background: white;
     border: 1px solid black;
     border-radius: 5px;
-    font-weight: 500;
+    font-weight: 600;
 }
-.btn:hover{
+
+.btn:hover {
     background-color: black;
     color: white;
 }
-.container{
-    margin: 0 150px;
+
+a {
+    color: black;
 }
 
-/* Style */
-/* Header Background */
-header{
-    background-image: url("../assets/Hero-bg.png");
+/* Header Section */
+#navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 38px 0;
 }
-/* Navbar Section */
-#navbar{
+
+#navbarhead {
+    background-image: url("../assets/Hero-bg.png");
+    margin-bottom: 100px;
+}
+
+#navbarhead-con {
+    padding: 38px 190px;
+}
+
+#navbarhead h1 {
+    font-size: 48px;
+    font-weight: bold;
+    margin: 30px 0;
+}
+
+#navbarhead p {
+    padding: 0 50px;
+    margin-bottom: 25px;
+}
+
+#contactbtn {
+    background-color: black;
+    color: white;
+}
+
+#contactbtn:hover {
+    background-color: white;
+    color: black;
+}
+
+/* why web development */
+#section-bg {
+    background-color: #0D132105;
+}
+
+#section-con {
+    padding: 50px 80px;
+}
+
+#why-web * {
+    margin-bottom: 20px;
+}
+
+.box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    gap: 150px;
+    border-radius: 20px;
+    margin: 30px;
+    padding: 30px;
+}
+
+#box-contant * {
+    margin-bottom: 20px;
+}
+
+/* Inspiration Section */
+#in-con {
+    padding: 0 100px;
+    margin: 50px 0;
+}
+
+#iframe-padding {
+    border: 1px solid #0D132120;
+    border-radius: 16px;
+    padding: 20px;
+}
+
+iframe {
+    border-radius: 16px;
+}
+
+/* Current Section */
+#current-contant {
+    margin: 100px 180px 50px;
+}
+
+#box1 {
+    background-color: #FF4C1E10;
+    width: 400px;
+    padding: 30px;
+    border-radius: 16px;
+}
+
+#box1 * {
+    margin-bottom: 10px;
+}
+
+#box2 {
+    background-color: #004CE809;
+    width: 400px;
+    padding: 30px;
+    border-radius: 16px;
+}
+
+#box2 * {
+    margin-bottom: 10px;
+}
+
+#box3 {
+    background-color: #FFDF0009;
+    width: 400px;
+    padding: 30px;
+    border-radius: 16px;
+}
+
+#box3 * {
+    margin-bottom: 10px;
+}
+
+#cureent-box {
     display: flex;
     justify-content: space-between;
 }
-#navbar h1{
-    font-size: 28px;
-    font-weight:bold ;
-}
-/* Navbar Head Section */
-#navbarhead{
-    text-align: center;
-    line-height: 50px;
+
+/* Next Target */
+#next {
+    margin: 80px 100px;
 }
 
-#contactbtn{
-    background-color: black;
+#next-contant {
+    margin: 80px 200px;
+}
+
+.next-box {
+    background-color: white;
+    border: 1px solid #0D132115;
+    border-radius: 16px;
+    padding: 40px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 20px;
+}
+
+.next-box * {
+    margin-bottom: 10px;
+}
+
+/* Support Section */
+#support-bg {
+    background-image: url("../assets/handshake.jpg");
+    padding: 70px 50px;
+    border-radius: 16px;
+    text-align: center;
+    background-position: center;
+    background-size: cover;
     color: white;
 }
-#contactbtn:hover{
-    background-color: white;
-    color: black;
+
+#support-bg p {
+    padding: 0 340px;
+    color: #ffffff60;
+}
+
+input {
+    padding: 20px;
+    border-radius: 16px;
+    border: none;
+}
+
+#input-sec * {
+    margin-bottom: 16px;
+}
+
+#input-con {
+    padding-right: 200px;
+
+}
+
+#input-btn {
+    font-weight: bold;
+}
+
+/* Footer Section */
+footer {
+    display: flex;
+    justify-content: space-between;
+    background-color: #0D132105;
+    padding: 32px 150px;
+    margin-top: 80px;
+    align-items: center;
 }
